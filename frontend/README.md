@@ -1,16 +1,31 @@
-# React + Vite
+# ChatFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive chat interface built with React and Vite, simulating real-time messaging behavior with a sidebar for contact selection and a dynamic message area.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://rodrigomzanetti.github.io/ChatFlow/
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, JavaScript, CSS
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Contact sidebar with user avatars
+- Dynamic chat area displaying messages per contact
+- Message input form
+- Static data simulating real conversations
+
+## Running Locally
+
+```bash
+git clone https://github.com/RodrigoMZanetti/ChatFlow
+cd ChatFlow/frontend
+npm install
+npm run dev
+```
+
+## Author
+
+Rodrigo Zanetti — [LinkedIn](https://linkedin.com/in/rodrigomaturanozanetti) · [GitHub](https://github.com/RodrigoMZanetti)
